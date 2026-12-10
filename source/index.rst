@@ -38,7 +38,7 @@ Jupyter notebook (iPython notebook)の形式（.ipynb）で配布予定です。
    excel_2
    excel_3
    powerpoint_1
-   .. powerpoint_2
+   powerpoint_2
    .. programming
    .. R_1
 
